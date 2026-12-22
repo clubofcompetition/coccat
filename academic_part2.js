@@ -1,17 +1,12 @@
 // ==========================================
-// ACADEMIC & SUBJECT QUESTION BANK (Part 1)
-// Contains: Exactly 300 Questions (Math, Logic, Verbal, Science, Humanities)
+// ACADEMIC & SUBJECT QUESTION BANK (Part 2 - Expanded to 800 Questions)
 // Levels: 10th (School), Intermediate (College), Graduation (University)
+// Subjects: Math, Logic, Verbal, General Science, General Studies
 // ==========================================
 
-window.academicPart1 = (function() {
-    // Ultra-compressed array format to bypass file size limits
+window.academicPart2 = (function() {
     // Format: [Level(1=10th, 2=Inter, 3=Grad), Subject(1=Math, 2=Logic, 3=Verbal, 4=Sci, 5=GK), Question, Correct, Wrong1, Wrong2, Wrong3]
     const raw = [
-        // ================================================
-        // 10TH LEVEL (SCHOOL) - 100 Questions
-        // ================================================
-        // 10th Math (1-20)
         [1, 1, "15 + 25 = ?", "40", "30", "50", "45"],
         [1, 1, "Square root of 144?", "12", "14", "16", "10"],
         [1, 1, "If x + 5 = 12, x is?", "7", "5", "8", "6"],
@@ -32,8 +27,6 @@ window.academicPart1 = (function() {
         [1, 1, "15 * 12 = ?", "180", "160", "150", "120"],
         [1, 1, "100 divided by 0.5?", "200", "50", "500", "150"],
         [1, 1, "Which is a multiple of 9?", "27", "19", "29", "38"],
-        
-        // 10th Logic (21-40)
         [1, 2, "Next in series: 2, 4, 6, 8, ?", "10", "9", "12", "11"],
         [1, 2, "Next in series: A, C, E, G, ?", "I", "H", "J", "K"],
         [1, 2, "Odd one out: Car, Bus, Bike, Apple", "Apple", "Car", "Bus", "Bike"],
@@ -54,8 +47,6 @@ window.academicPart1 = (function() {
         [1, 2, "Cat is to Kitten as Dog is to?", "Puppy", "Cub", "Calf", "Foal"],
         [1, 2, "Odd one out: East, West, North, Up", "Up", "East", "West", "North"],
         [1, 2, "Which of the following is a shape?", "Circle", "Red", "Soft", "Loud"],
-
-        // 10th Verbal (41-60)
         [1, 3, "Synonym of HAPPY?", "Joyful", "Sad", "Angry", "Tired"],
         [1, 3, "Antonym of FAST?", "Slow", "Quick", "Rapid", "Swift"],
         [1, 3, "Past tense of GO?", "Went", "Gone", "Going", "Goes"],
@@ -76,8 +67,6 @@ window.academicPart1 = (function() {
         [1, 3, "Antonym of BEGIN?", "End", "Start", "Open", "Launch"],
         [1, 3, "He ___ to school every day.", "Goes", "Go", "Going", "Gone"],
         [1, 3, "Synonym of QUICK?", "Fast", "Slow", "Late", "Delay"],
-        
-        // 10th Science (61-80)
         [1, 4, "Chemical formula for water?", "H2O", "CO2", "O2", "H2O2"],
         [1, 4, "Planet closest to the Sun?", "Mercury", "Venus", "Earth", "Mars"],
         [1, 4, "Gas we breathe to survive?", "Oxygen", "Nitrogen", "Carbon Dioxide", "Helium"],
@@ -98,8 +87,6 @@ window.academicPart1 = (function() {
         [1, 4, "Largest organ of the human body?", "Skin", "Liver", "Brain", "Heart"],
         [1, 4, "Chemical formula for table salt?", "NaCl", "KCl", "NaOH", "HCl"],
         [1, 4, "Gas absorbed by plants during photosynthesis?", "Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
-        
-        // 10th General Studies (81-100)
         [1, 5, "Capital of India?", "New Delhi", "Mumbai", "Kolkata", "Chennai"],
         [1, 5, "National Animal of India?", "Tiger", "Lion", "Elephant", "Leopard"],
         [1, 5, "First Prime Minister of India?", "Jawaharlal Nehru", "Mahatma Gandhi", "Sardar Patel", "Subhas Bose"],
@@ -120,11 +107,6 @@ window.academicPart1 = (function() {
         [1, 5, "Where is the Gateway of India located?", "Mumbai", "New Delhi", "Chennai", "Kolkata"],
         [1, 5, "National Bird of India?", "Peacock", "Parrot", "Pigeon", "Crow"],
         [1, 5, "Days in a Leap Year?", "366", "365", "364", "367"],
-
-        // ================================================
-        // INTERMEDIATE LEVEL (COLLEGE) - 100 Questions
-        // ================================================
-        // Inter Math (101-120)
         [2, 1, "Value of 5! (5 factorial)?", "120", "60", "24", "100"],
         [2, 1, "Probability of a fair coin landing Heads?", "0.5", "1", "0.25", "0.75"],
         [2, 1, "Log base 10 of 100 is?", "2", "10", "1", "3"],
@@ -145,8 +127,6 @@ window.academicPart1 = (function() {
         [2, 1, "Value of tan(45°)?", "1", "0", "-1", "0.5"],
         [2, 1, "Surface area formula of a sphere?", "4*pi*r^2", "pi*r^2", "2*pi*r", "4/3*pi*r^3"],
         [2, 1, "10% of 20% of 100?", "2", "10", "5", "20"],
-        
-        // Inter Logic (121-140)
         [2, 2, "If A=1, B=2... Z=26, value of BAT?", "23", "22", "24", "21"],
         [2, 2, "Next in: 1, 1, 2, 3, 5, 8, ?", "13", "10", "12", "11"],
         [2, 2, "Face South, turn 90 deg clockwise. Which way now?", "West", "East", "North", "South"],
@@ -167,12 +147,10 @@ window.academicPart1 = (function() {
         [2, 2, "Odd one out: Teacher, Doctor, Engineer, Student", "Student", "Teacher", "Doctor", "Engineer"],
         [2, 2, "If 'GO' = 32, 'SHE' = 49, 'SOME' = ?", "56", "50", "60", "52"],
         [2, 2, "A is East of B. C is North of B. C relative to A is?", "North-West", "North-East", "South-West", "South-East"],
-
-        // Inter Verbal (141-160)
         [2, 3, "Synonym of METICULOUS?", "Careful", "Careless", "Messy", "Quick"],
         [2, 3, "Antonym of OBSCURE?", "Clear", "Hidden", "Dark", "Vague"],
         [2, 3, "Meaning of 'Bite the bullet'?", "Endure bravely", "Eat fast", "Shoot", "Run away"],
-        [2, 3, "Correct spelling?", "Embarrass", "Embarass", "Embaras", "Emmbarrass"],
+        [2, 3, "Correct spelling of Embarrass?", "Embarrass", "Embarass", "Embaras", "Emmbarrass"],
         [2, 3, "Preposition in 'The shoes are under the bed'", "Under", "The", "Bed", "Are"],
         [2, 3, "Plural of Phenomenon?", "Phenomena", "Phenomenons", "Phenomenon", "Phenomenas"],
         [2, 3, "Synonym of CANDID?", "Honest", "Fake", "Shy", "Quiet"],
@@ -182,15 +160,13 @@ window.academicPart1 = (function() {
         [2, 3, "Synonym of LUCID?", "Clear", "Confusing", "Dark", "Thick"],
         [2, 3, "Antonym of ZEALOUS?", "Apathetic", "Eager", "Passionate", "Active"],
         [2, 3, "'If I ___ a bird, I would fly.'", "were", "was", "am", "be"],
-        [2, 3, "Meaning of 'A piece of cake'?", "Easy task", "Dessert", "Hard work", "Gift"],
+        [2, 3, "Idiom 'A piece of cake' means?", "Easy task", "Dessert", "Hard work", "Gift"],
         [2, 3, "Synonym of VAST?", "Immense", "Tiny", "Small", "Narrow"],
         [2, 3, "Antonym of DILIGENT?", "Lazy", "Hardworking", "Smart", "Active"],
-        [2, 3, "Correct spelling?", "Accommodation", "Accomodation", "Acommodation", "Acomodation"],
+        [2, 3, "Correct spelling of Accommodation?", "Accommodation", "Accomodation", "Acommodation", "Acomodation"],
         [2, 3, "'Break the ice' means?", "Start conversation", "Break glass", "Be cold", "End fight"],
         [2, 3, "Scientific study of stars?", "Astronomy", "Astrology", "Geology", "Biology"],
         [2, 3, "A person who hates mankind?", "Misanthrope", "Philanthropist", "Optimist", "Pessimist"],
-
-        // Inter Science (161-180)
         [2, 4, "Atomic number of Carbon?", "6", "8", "12", "14"],
         [2, 4, "Valency of Oxygen?", "2", "1", "4", "3"],
         [2, 4, "Newton's Second Law equation?", "F=ma", "E=mc2", "v=u+at", "P=W/t"],
@@ -211,8 +187,6 @@ window.academicPart1 = (function() {
         [2, 4, "Metal liquid at room temp?", "Mercury", "Gold", "Iron", "Lead"],
         [2, 4, "Basic structural unit of life?", "Cell", "Atom", "Molecule", "Tissue"],
         [2, 4, "Main gas in natural biogas?", "Methane", "Ethane", "Propane", "Butane"],
-
-        // Inter GK (181-200)
         [2, 5, "Fundamental Rights are in which Part?", "Part III", "Part II", "Part IV", "Part V"],
         [2, 5, "Year of First War of Independence?", "1857", "1947", "1757", "1901"],
         [2, 5, "Longest bone in human body?", "Femur", "Tibia", "Radius", "Ulna"],
@@ -233,11 +207,6 @@ window.academicPart1 = (function() {
         [2, 5, "Largest hot desert?", "Sahara", "Gobi", "Thar", "Kalahari"],
         [2, 5, "First female PM of India?", "Indira Gandhi", "Pratibha Patil", "Sarojini Naidu", "Sushma Swaraj"],
         [2, 5, "Ozone layer protects from?", "UV Rays", "Infrared", "Microwaves", "Radio"],
-
-        // ================================================
-        // GRADUATION LEVEL (UNIVERSITY) - 100 Questions
-        // ================================================
-        // Grad Math (201-220)
         [3, 1, "A and B finish in 10 days. A alone 15 days. B alone?", "30 days", "20 days", "25 days", "40 days"],
         [3, 1, "Money doubles in 5 years simple interest. Rate?", "20%", "10%", "15%", "25%"],
         [3, 1, "Train 100m passes pole in 10s. Speed in km/hr?", "36", "72", "54", "18"],
@@ -252,14 +221,12 @@ window.academicPart1 = (function() {
         [3, 1, "Log2(8) + Log2(4) = ?", "5", "3", "2", "8"],
         [3, 1, "Integration of e^x dx?", "e^x", "x*e^x", "e^x/x", "e"],
         [3, 1, "Area of equilateral triangle side 'a'?", "(sqrt(3)/4)a^2", "(sqrt(3)/2)a^2", "a^2", "3a"],
-        [3, 1, "Sin^2(x) + Cos^2(x) = ?", "1", "0", "-1", "2"],
+        [3, 1, "Sin^2(x) + Cos^2(x) equals?", "1", "0", "-1", "2"],
         [3, 1, "Boat speed 15km/hr, stream 3km/hr. Downstream speed?", "18 km/hr", "12 km/hr", "15 km/hr", "3 km/hr"],
         [3, 1, "Value of 5P3?", "60", "120", "20", "10"],
         [3, 1, "10 men do work in 15 days. 15 men take?", "10 days", "5 days", "12 days", "20 days"],
         [3, 1, "What % of 50 is 2?", "4%", "2%", "5%", "10%"],
         [3, 1, "Simple interest on Rs 2000 at 5% for 4 yrs?", "Rs 400", "Rs 200", "Rs 500", "Rs 800"],
-
-        // Grad Logic (221-240)
         [3, 2, "All A are B. Some B are C. Therefore Some A are C?", "Not necessarily", "Always True", "Always False", "Paradoxical"],
         [3, 2, "5 machines, 5 mins, 5 widgets. 100 machines, 100 widgets?", "5 mins", "100 mins", "1 min", "50 mins"],
         [3, 2, "Bat & ball = $1.10. Bat is $1.00 more than ball. Ball is?", "$0.05", "$0.10", "$0.15", "$0.50"],
@@ -276,16 +243,14 @@ window.academicPart1 = (function() {
         [3, 2, "Missing: 1, 8, 27, 64, ?", "125", "100", "144", "120"],
         [3, 2, "'Drink X to stay healthy'. Assumption: People want health?", "Implicit", "Not implicit", "False", "Irrelevant"],
         [3, 2, "DOCTOR:PATIENT as...", "Lawyer:Client", "Teacher:Chalk", "Driver:Car", "Shop:Buyer"],
-        [3, 2, "400m race. A gives B 5s start, wins by 15m. A speed 8m/s. B speed?", "Cannot determine", "5 m/s", "8 m/s", "10 m/s"],
+        [3, 2, "400m race. A gives B 5s start, wins by 15m. A speed 8m/s. B speed?", "7 m/s", "5 m/s", "8 m/s", "10 m/s"],
         [3, 2, "A+B=mother, A-B=bro, A%B=father, A*B=sis. P is uncle of Q?", "P-M+N*Q", "P+S-N*Q", "P-M%N*Q", "P+M*N*Q"],
         [3, 2, "Max triangles in pentagon with all diagonals?", "35", "25", "40", "30"],
         [3, 2, "Non-leap year calendar repeats in?", "11 years", "5 years", "4 years", "12 years"],
-
-        // Grad Verbal (241-260)
         [3, 3, "OPPOSITE of EPHEMERAL?", "Permanent", "Transient", "Fleeting", "Brief"],
         [3, 3, "Antonym of MITIGATE?", "Aggravate", "Soothe", "Calm", "Reduce"],
         [3, 3, "Quid pro quo means?", "Something for something", "Nothing", "Everything", "Legal right"],
-        [3, 3, "Correct spelling?", "Hierarchy", "Heirarchy", "Heirachy", "Hierachy"],
+        [3, 3, "Correct spelling of Hierarchy?", "Hierarchy", "Heirarchy", "Heirachy", "Hierachy"],
         [3, 3, "Person speaking many languages?", "Polyglot", "Linguist", "Introvert", "Extrovert"],
         [3, 3, "Synonym of UBIQUITOUS?", "Omnipresent", "Rare", "Scarce", "Hidden"],
         [3, 3, "Antonym of CACOPHONY?", "Harmony", "Noise", "Clamor", "Din"],
@@ -296,14 +261,12 @@ window.academicPart1 = (function() {
         [3, 3, "Antonym of EXONERATE?", "Convict", "Free", "Clear", "Release"],
         [3, 3, "Study of coins?", "Numismatics", "Philately", "Epigraphy", "Archaeology"],
         [3, 3, "'Cross the Rubicon' means?", "Point of no return", "Swim river", "Win war", "Admit defeat"],
-        [3, 3, "Correct spelling?", "Superintendent", "Suprintendent", "Superintendant", "Supperintendent"],
+        [3, 3, "Correct spelling of Superintendent?", "Superintendent", "Suprintendent", "Superintendant", "Supperintendent"],
         [3, 3, "Synonym of PERNICIOUS?", "Harmful", "Helpful", "Kind", "Good"],
         [3, 3, "Antonym of GREGARIOUS?", "Introverted", "Sociable", "Outgoing", "Friendly"],
         [3, 3, "'De facto' means?", "In fact/reality", "By law", "In future", "In past"],
         [3, 3, "Person who collects stamps?", "Philatelist", "Numismatist", "Scientist", "Artist"],
         [3, 3, "'Pyrrhic victory' means?", "Victory at too great a cost", "Easy win", "Crushing defeat", "Mutual draw"],
-
-        // Grad Science (261-280)
         [3, 4, "Einstein won Nobel Prize for?", "Photoelectric Effect", "Relativity", "Gravity", "Thermodynamics"],
         [3, 4, "Principle explaining aircraft lift?", "Bernoulli's", "Archimedes", "Newton 3rd", "Pascal's"],
         [3, 4, "DNA double helix co-discovered by Crick and?", "Watson", "Mendel", "Darwin", "Pasteur"],
@@ -324,8 +287,6 @@ window.academicPart1 = (function() {
         [3, 4, "Instrument measuring atmospheric pressure?", "Barometer", "Hygrometer", "Thermometer", "Anemometer"],
         [3, 4, "Lightest metal on periodic table?", "Lithium", "Osmium", "Aluminum", "Magnesium"],
         [3, 4, "First cloned mammal?", "Dolly the Sheep", "Mickey", "Polly", "Tom"],
-
-        // Grad GK (281-300)
         [3, 5, "Heart and Soul of Constitution (Ambedkar)?", "Article 32", "Preamble", "Article 14", "Article 21"],
         [3, 5, "Who calculates GDP in India?", "NSO", "RBI", "Finance Min", "NITI Aayog"],
         [3, 5, "Repo Rate determined by?", "RBI", "SBI", "SEBI", "Finance Min"],
@@ -346,11 +307,6 @@ window.academicPart1 = (function() {
         [3, 5, "Who appoints Chief Justice of India?", "President", "Prime Minister", "Parliament", "Vice President"],
         [3, 5, "Inflation measured using?", "CPI & WPI", "GDP Growth", "GNP Deflator", "Repo Rate"],
         [3, 5, "RTE Act passed in?", "2009", "2010", "2005", "2008"],
-
-        // ================================================
-        // ADDITIONAL 100 QUESTIONS (Bringing Total to 400)
-        // ================================================
-        // --- 10th Level (33 Questions) ---
         [1, 1, "If 3x = 15, x is?", "5", "3", "10", "15"],
         [1, 1, "Area of a circle?", "pi*r^2", "2*pi*r", "pi*d", "2*r"],
         [1, 1, "Next even number after 14?", "16", "15", "18", "20"],
@@ -383,9 +339,7 @@ window.academicPart1 = (function() {
         [1, 5, "Who built the Taj Mahal?", "Shah Jahan", "Akbar", "Babur", "Humayun"],
         [1, 5, "National game of India?", "Hockey", "Cricket", "Kabaddi", "Football"],
         [1, 5, "Fastest land animal?", "Cheetah", "Lion", "Tiger", "Leopard"],
-        [1, 5, "Which is the current leap year?", "2024", "2025", "2026", "2027"],
-
-        // --- Intermediate Level (33 Questions) ---
+        [1, 5, "Which of these is a leap year?", "2024", "2025", "2026", "2027"],
         [2, 1, "Log base 2 of 16?", "4", "8", "3", "2"],
         [2, 1, "Derivative of 3x?", "3", "x", "3x", "0"],
         [2, 1, "Value of Cos(90°)?", "0", "1", "-1", "0.5"],
@@ -404,7 +358,7 @@ window.academicPart1 = (function() {
         [2, 3, "Antonym of COMPLICATED?", "Simple", "Hard", "Tough", "Intricate"],
         [2, 3, "Meaning of 'Under the weather'?", "Sick", "Raining", "Cold", "Happy"],
         [2, 3, "Plural of Syllabus?", "Syllabi", "Syllabuses", "Syllabise", "Syllabs"],
-        [2, 3, "Correct spelling?", "Committee", "Comittee", "Commitee", "Comitee"],
+        [2, 3, "Correct spelling of Committee?", "Committee", "Comittee", "Commitee", "Comitee"],
         [2, 3, "A person who loves books?", "Bibliophile", "Philanthropist", "Misogynist", "Linguist"],
         [2, 3, "Synonym of ABUNDANT?", "Plentiful", "Scarce", "Rare", "Few"],
         [2, 4, "Chemical formula for Sulfuric Acid?", "H2SO4", "HCl", "HNO3", "H2O"],
@@ -419,8 +373,6 @@ window.academicPart1 = (function() {
         [2, 5, "World's largest hot desert?", "Sahara", "Antarctic", "Arctic", "Gobi"],
         [2, 5, "First President of India?", "Dr. Rajendra Prasad", "Jawaharlal Nehru", "S. Radhakrishnan", "Zakir Husain"],
         [2, 5, "Currency of the UK?", "Pound Sterling", "Euro", "Dollar", "Franc"],
-
-        // --- Graduation Level (34 Questions) ---
         [3, 1, "Probability of drawing 2 aces from 52 cards?", "1/221", "1/169", "4/52", "2/52"],
         [3, 1, "Integral of 1/x dx?", "ln|x|", "x^2", "e^x", "1/x^2"],
         [3, 1, "Sum of infinite geometric series 1 + 1/2 + 1/4...?", "2", "Infinity", "1.5", "3"],
@@ -455,11 +407,6 @@ window.academicPart1 = (function() {
         [3, 5, "Who wrote 'The Wealth of Nations'?", "Adam Smith", "Karl Marx", "John Maynard Keynes", "Amartya Sen"],
         [3, 5, "What is the capital of New Zealand?", "Wellington", "Ottawa", "Auckland", "Sydney"],
         [3, 5, "Which is the deepest lake in the world?", "Lake Baikal", "Lake Superior", "Caspian Sea", "Lake Victoria"],
-
-        // ================================================
-        // ADDITIONAL 100 QUESTIONS (Bringing Total to 500)
-        // ================================================
-        // --- 10th Level (33 Questions) ---
         [1, 1, "Find the value of 5^3", "125", "25", "15", "625"],
         [1, 1, "A triangle with 3 equal sides is called?", "Equilateral", "Isosceles", "Scalene", "Right-angled"],
         [1, 1, "0.5 expressed as a percentage?", "50%", "5%", "0.05%", "500%"],
@@ -493,8 +440,6 @@ window.academicPart1 = (function() {
         [1, 5, "Largest mammal?", "Blue Whale", "Elephant", "Giraffe", "Shark"],
         [1, 5, "Colors in Indian Flag?", "3 plus navy blue wheel", "2", "4", "5"],
         [1, 5, "Independence day of USA?", "July 4", "July 14", "June 4", "August 15"],
-
-        // --- Intermediate Level (33 Questions) ---
         [2, 1, "Log10(1000) = ?", "3", "2", "10", "4"],
         [2, 1, "Derivative of 5x^2?", "10x", "5x", "10", "x^2"],
         [2, 1, "Integral of 3x^2 dx?", "x^3", "3x^3", "x^2", "6x"],
@@ -528,8 +473,6 @@ window.academicPart1 = (function() {
         [2, 5, "In which year did Titanic sink?", "1912", "1905", "1920", "1915"],
         [2, 5, "Who wrote 'Romeo and Juliet'?", "William Shakespeare", "Charles Dickens", "Jane Austen", "Mark Twain"],
         [2, 5, "Currency of Russia?", "Ruble", "Yen", "Euro", "Peso"],
-
-        // --- Graduation Level (34 Questions) ---
         [3, 1, "Limit of (sin x)/x as x approaches 0?", "1", "0", "Infinity", "-1"],
         [3, 1, "Determinant of a 3x3 identity matrix?", "1", "0", "3", "9"],
         [3, 1, "Derivative of e^(2x)?", "2e^(2x)", "e^(2x)", "x*e^(2x)", "2xe^(2x)"],
@@ -563,42 +506,341 @@ window.academicPart1 = (function() {
         [3, 5, "Who developed the Polio vaccine?", "Jonas Salk", "Alexander Fleming", "Edward Jenner", "Louis Pasteur"],
         [3, 5, "In what year did the Soviet Union collapse?", "1991", "1989", "1993", "1985"],
         [3, 5, "Deepest known point in the Earth's oceans?", "Mariana Trench", "Tonga Trench", "Puerto Rico Trench", "Java Trench"],
-        [3, 5, "Which economist wrote 'The General Theory of Employment, Interest and Money'?", "John Maynard Keynes", "Adam Smith", "Karl Marx", "Milton Friedman"]
+        [3, 5, "Which economist wrote 'The General Theory of Employment, Interest and Money'?", "John Maynard Keynes", "Adam Smith", "Karl Marx", "Milton Friedman"],
+        [1, 1, "What is 25% of 400?", "100", "80", "120", "75"],
+        [1, 1, "What is the square root of 225?", "15", "13", "14", "16"],
+        [1, 1, "If 6x = 48, what is x?", "8", "6", "7", "9"],
+        [1, 1, "Find the LCM of 5 and 12.", "60", "30", "24", "45"],
+        [1, 1, "Find the HCF of 16 and 24.", "8", "4", "6", "12"],
+        [1, 1, "What is the perimeter of a rectangle of length 9cm and breadth 4cm?", "26 cm", "36 cm", "13 cm", "22 cm"],
+        [1, 1, "What is the area of a triangle with base 8cm and height 6cm?", "24 sq cm", "48 sq cm", "14 sq cm", "28 sq cm"],
+        [1, 1, "Convert 3/5 into a percentage.", "60%", "50%", "40%", "75%"],
+        [1, 1, "If a pen costs Rs 15, how much do 8 pens cost?", "Rs 120", "Rs 105", "Rs 135", "Rs 110"],
+        [1, 1, "Simplify: 36 / 6 + 4 * 3", "18", "30", "16", "24"],
+        [1, 1, "What is the value of 2^6?", "64", "32", "128", "48"],
+        [1, 1, "What is the average of 12, 18, and 30?", "20", "18", "22", "15"],
+        [1, 1, "Which of the following is a prime number?", "19", "21", "27", "33"],
+        [1, 1, "How many minutes are in 3 hours 20 minutes?", "200 mins", "180 mins", "210 mins", "190 mins"],
+        [1, 1, "If CP = Rs 250 and SP = Rs 300, what is the profit %?", "20%", "25%", "15%", "10%"],
+        [1, 1, "What is the cube root of 64?", "4", "8", "6", "3"],
+        [1, 1, "Find the simple interest on Rs 800 at 5% for 3 years.", "Rs 120", "Rs 100", "Rs 150", "Rs 80"],
+        [1, 1, "If a train moves at 54 km/hr, what is its speed in m/s?", "15 m/s", "18 m/s", "12 m/s", "20 m/s"],
+        [1, 1, "What is 0.25 * 0.4?", "0.1", "1.0", "0.01", "0.4"],
+        [1, 1, "Sum of angles in a pentagon is?", "540°", "360°", "720°", "450°"],
+        [1, 2, "Next in series: 4, 8, 12, 16, ?", "20", "18", "22", "24"],
+        [1, 2, "Next in series: B, E, H, K, ?", "N", "M", "O", "L"],
+        [1, 2, "Odd one out: January, March, May, April", "April", "January", "March", "May"],
+        [1, 2, "Doctor is to Stethoscope as Carpenter is to?", "Saw", "Chalk", "Pen", "Brush"],
+        [1, 2, "If CAT = 24 (A=1..Z=26), what is DOG?", "26", "24", "28", "22"],
+        [1, 2, "A walks 3km North, then 4km East. Shortest distance from start?", "5 km", "7 km", "6 km", "4 km"],
+        [1, 2, "Odd one out: Mercury, Mars, Earth, Sun", "Sun", "Mercury", "Mars", "Earth"],
+        [1, 2, "Next in series: 81, 64, 49, 36, ?", "25", "20", "16", "30"],
+        [1, 2, "Glove is to Hand as Sock is to?", "Foot", "Head", "Leg", "Arm"],
+        [1, 2, "If yesterday was Sunday, what is the day after tomorrow?", "Wednesday", "Tuesday", "Thursday", "Monday"],
+        [1, 2, "Which word CANNOT be made from 'TEACHER'?", "CHAIR", "REACH", "HEART", "CHEAT"],
+        [1, 2, "Odd one out: Gold, Silver, Copper, Wood", "Wood", "Gold", "Silver", "Copper"],
+        [1, 2, "Next in series: 1, 2, 4, 7, 11, ?", "16", "15", "17", "14"],
+        [1, 2, "Library is to Books as Museum is to?", "Artifacts", "Medicines", "Trains", "Planes"],
+        [1, 2, "If 3 * 4 = 12 and 4 * 5 = 20, then 6 * 7 = ?", "42", "36", "48", "40"],
+        [1, 2, "Ravi is 7th from top and 14th from bottom in class. Total students?", "20", "21", "19", "22"],
+        [1, 2, "Odd one out: Violin, Guitar, Sitar, Flute", "Flute", "Violin", "Guitar", "Sitar"],
+        [1, 2, "Next in series: 50, 45, 40, 35, ?", "30", "25", "32", "28"],
+        [1, 2, "Water is to Dam as Electricity is to?", "Battery", "Wire", "Bulb", "Switch"],
+        [1, 2, "Exact reverse of the word 'FLOW'?", "WOLF", "FOWL", "LOWF", "OWLF"],
+        [1, 3, "Synonym of BRAVE?", "Courageous", "Timid", "Weak", "Afraid"],
+        [1, 3, "Antonym of ANCIENT?", "Modern", "Old", "Historic", "Aged"],
+        [1, 3, "Past tense of WRITE?", "Wrote", "Written", "Writed", "Writing"],
+        [1, 3, "Plural of Leaf?", "Leaves", "Leafs", "Leves", "Leafes"],
+        [1, 3, "Fill in the blank: She is fond ___ music.", "of", "in", "at", "with"],
+        [1, 3, "Choose the correctly spelled word:", "Necessary", "Neccessary", "Necesary", "Neccesary"],
+        [1, 3, "Synonym of SILENT?", "Quiet", "Noisy", "Loud", "Harsh"],
+        [1, 3, "Antonym of VICTORY?", "Defeat", "Win", "Success", "Triumph"],
+        [1, 3, "A person who flies an airplane is a?", "Pilot", "Captain", "Driver", "Sailor"],
+        [1, 3, "Identify the pronoun: 'They went to the park.'", "They", "Went", "Park", "The"],
+        [1, 3, "Fill in the blank: Sun rises ___ the east.", "in", "on", "at", "by"],
+        [1, 3, "Plural of Goose?", "Geese", "Gooses", "Geeses", "Goose"],
+        [1, 3, "Past tense of BUY?", "Bought", "Buyed", "Brought", "Buying"],
+        [1, 3, "Synonym of SMART?", "Intelligent", "Dull", "Slow", "Foolish"],
+        [1, 3, "Antonym of HEAVY?", "Light", "Dark", "Hard", "Strong"],
+        [1, 3, "A group of wolves is called a?", "Pack", "Flock", "Herd", "Swarm"],
+        [1, 3, "Fill in the blank: He is ___ university student.", "a", "an", "the", "no article"],
+        [1, 3, "Meaning of 'Once in a blue moon'?", "Very rarely", "Every month", "Always", "Never"],
+        [1, 3, "Correct superlative form of 'Bad'?", "Worst", "Worse", "Baddest", "Most bad"],
+        [1, 3, "Antonym of POLITE?", "Rude", "Kind", "Gentle", "Nice"],
+        [1, 4, "Chemical symbol for Gold?", "Au", "Ag", "Gd", "Go"],
+        [1, 4, "Chemical symbol for Sodium?", "Na", "So", "S", "Sd"],
+        [1, 4, "Which vitamin deficiency causes Scurvy?", "Vitamin C", "Vitamin A", "Vitamin D", "Vitamin K"],
+        [1, 4, "Which vitamin deficiency causes Night Blindness?", "Vitamin A", "Vitamin B", "Vitamin C", "Vitamin E"],
+        [1, 4, "SI unit of Electrical Resistance?", "Ohm", "Volt", "Ampere", "Watt"],
+        [1, 4, "Which part of the brain controls balance?", "Cerebellum", "Cerebrum", "Medulla", "Spinal Cord"],
+        [1, 4, "Normal human body temperature in Celsius?", "37°C", "35°C", "39°C", "40°C"],
+        [1, 4, "Which gas is filled in electric bulbs?", "Argon", "Oxygen", "Hydrogen", "Carbon Dioxide"],
+        [1, 4, "Study of birds is called?", "Ornithology", "Entomology", "Botany", "Zoology"],
+        [1, 4, "Which mirror is used as a rear-view mirror in vehicles?", "Convex mirror", "Concave mirror", "Plane mirror", "Prism"],
+        [1, 4, "What is the SI unit of Work and Energy?", "Joule", "Newton", "Watt", "Pascal"],
+        [1, 4, "Which blood cells help in clotting of blood?", "Platelets", "RBC", "WBC", "Plasma"],
+        [1, 4, "Which planet is known as the Morning Star?", "Venus", "Mars", "Mercury", "Jupiter"],
+        [1, 4, "Pure water has a pH value of?", "7", "1", "14", "5"],
+        [1, 4, "Which organ purifies blood by removing urine waste?", "Kidney", "Heart", "Stomach", "Pancreas"],
+        [1, 4, "What is the chemical formula of Carbon Dioxide?", "CO2", "CO", "C2O", "CH4"],
+        [1, 4, "Brass is an alloy of Copper and?", "Zinc", "Tin", "Iron", "Lead"],
+        [1, 4, "Which instrument measures body temperature?", "Thermometer", "Barometer", "Hydrometer", "Ammeter"],
+        [1, 4, "Sound cannot travel through?", "Vacuum", "Water", "Steel", "Air"],
+        [1, 4, "What is the largest gland in the human body?", "Liver", "Pancreas", "Thyroid", "Pituitary"],
+        [1, 5, "Which city is the capital of Telangana?", "Hyderabad", "Warangal", "Vijayawada", "Visakhapatnam"],
+        [1, 5, "Who composed the national song 'Vande Mataram'?", "Bankim Chandra Chatterjee", "Rabindranath Tagore", "Subramania Bharati", "Sarojini Naidu"],
+        [1, 5, "Which is the largest state in India by area?", "Rajasthan", "Madhya Pradesh", "Maharashtra", "Uttar Pradesh"],
+        [1, 5, "In which year did India become a Republic?", "1950", "1947", "1949", "1952"],
+        [1, 5, "Which river flows through the city of Hyderabad?", "Musi", "Godavari", "Krishna", "Tungabhadra"],
+        [1, 5, "Charminar is located in which Indian city?", "Hyderabad", "Delhi", "Lucknow", "Jaipur"],
+        [1, 5, "Who was the first woman IPS officer of India?", "Kiran Bedi", "Anna Chandy", "Sarojini Naidu", "Sucheta Kripalani"],
+        [1, 5, "Which Indian state is known as the 'Spice Garden of India'?", "Kerala", "Assam", "Karnataka", "Tamil Nadu"],
+        [1, 5, "Which city is known as the 'Pink City' of India?", "Jaipur", "Udaipur", "Jodhpur", "Bikaner"],
+        [1, 5, "When is National Science Day celebrated in India?", "28 February", "15 September", "5 June", "12 January"],
+        [1, 5, "Which is the longest river flowing entirely within India?", "Godavari", "Ganga", "Yamuna", "Narmada"],
+        [1, 5, "Who founded the Indian National Army (Azad Hind Fauj) leadership in 1943?", "Subhas Chandra Bose", "Bhagat Singh", "Lala Lajpat Rai", "Bal Gangadhar Tilak"],
+        [1, 5, "Which country is known as the 'Land of the Rising Sun'?", "Japan", "China", "South Korea", "Thailand"],
+        [1, 5, "Where is the Sun Temple of Konark located?", "Odisha", "Tamil Nadu", "Gujarat", "Bihar"],
+        [1, 5, "Which is the highest dam in India?", "Tehri Dam", "Bhakra Nangal", "Hirakud Dam", "Nagarjuna Sagar"],
+        [1, 5, "Who is known as the 'Nightingale of India'?", "Sarojini Naidu", "Lata Mangeshkar", "Indira Gandhi", "Annie Besant"],
+        [1, 5, "Which festival is celebrated as the harvest festival of Andhra & Telangana?", "Sankranti", "Onam", "Bihu", "Lohri"],
+        [1, 5, "How many spokes are in the Ashoka Chakra on the Indian flag?", "24", "20", "18", "32"],
+        [1, 5, "Which is the largest freshwater lake in India?", "Wular Lake", "Chilika Lake", "Dal Lake", "Kolleru Lake"],
+        [1, 5, "Who wrote the epic 'Ramayana'?", "Valmiki", "Vyasa", "Kalidasa", "Tulsidas"],
+        [2, 1, "What is the value of 6! / 4! ?", "30", "24", "15", "36"],
+        [2, 1, "If sin(x) = 3/5 (x acute), what is cos(x)?", "4/5", "3/4", "5/4", "2/5"],
+        [2, 1, "What is the derivative of cos(x)?", "-sin(x)", "sin(x)", "tan(x)", "-cos(x)"],
+        [2, 1, "Sum of roots of x^2 - 7x + 12 = 0?", "7", "12", "-7", "5"],
+        [2, 1, "Product of roots of 2x^2 - 5x + 6 = 0?", "3", "6", "5/2", "-3"],
+        [2, 1, "Value of log2(32)?", "5", "4", "6", "16"],
+        [2, 1, "Number of subsets of a set with 4 elements?", "16", "8", "12", "32"],
+        [2, 1, "Value of 6C2 (combinations)?", "15", "30", "12", "20"],
+        [2, 1, "Midpoint of (2, 4) and (6, 8)?", "(4, 6)", "(3, 5)", "(8, 12)", "(4, 4)"],
+        [2, 1, "10th term of AP: 3, 7, 11, 15, ...?", "39", "43", "35", "41"],
+        [2, 1, "If A = {1,2,3} and B = {2,3,4}, what is A ∩ B?", "{2, 3}", "{1, 4}", "{1, 2, 3, 4}", "{2}"],
+        [2, 1, "What is i^2 in complex numbers?", "-1", "1", "0", "i"],
+        [2, 1, "Slope of a line perpendicular to y = 2x + 5?", "-1/2", "2", "1/2", "-2"],
+        [2, 1, "Integral of cos(x) dx?", "sin(x) + C", "-sin(x) + C", "cos(x) + C", "tan(x) + C"],
+        [2, 1, "Value of sec(60°)?", "2", "1/2", "sqrt(2)", "sqrt(3)"],
+        [2, 1, "If 3^(x-1) = 27, what is x?", "4", "3", "2", "5"],
+        [2, 1, "What is the discriminant of x^2 + 4x + 4 = 0?", "0", "16", "8", "-16"],
+        [2, 1, "Volume of a cone of radius r and height h?", "(1/3)*pi*r^2*h", "pi*r^2*h", "(2/3)*pi*r^2*h", "2*pi*r*h"],
+        [2, 1, "Two coins tossed simultaneously. Probability of at least one Head?", "3/4", "1/2", "1/4", "1"],
+        [2, 1, "If 20% of a number is 45, what is 40% of that number?", "90", "180", "75", "100"],
+        [2, 2, "Next in series: 3, 7, 15, 31, ?", "63", "62", "55", "65"],
+        [2, 2, "If TABLE is coded as GZYOV (reverse alphabet), CHAIR is?", "XSZRI", "XSZRJ", "XSYRI", "WSZRI"],
+        [2, 2, "A man faces North, turns 135° clockwise, then 90° anti-clockwise. Facing?", "North-East", "South-East", "North-West", "East"],
+        [2, 2, "Statements: Some pens are books. All books are papers. Conclusion: Some pens are papers.", "Follows", "Does not follow", "False", "Contradictory"],
+        [2, 2, "Angle between clock hands at 2:30?", "105°", "110°", "90°", "120°"],
+        [2, 2, "Odd one out: 121, 144, 169, 195", "195", "121", "144", "169"],
+        [2, 2, "Next in series: BDF, CFI, DHL, ?", "EJO", "EKO", "EJN", "FJO"],
+        [2, 2, "If 15 August 2021 was Sunday, what day was 15 August 2022?", "Monday", "Tuesday", "Sunday", "Saturday"],
+        [2, 2, "Introducing a woman, Ram says 'She is the mother of my wife's brother.' Who is she to Ram?", "Mother-in-law", "Aunt", "Sister-in-law", "Mother"],
+        [2, 2, "If '+' is '-', '-' is '*', '*' is '/', then 10 - 2 + 4 * 2 = ?", "18", "12", "16", "20"],
+        [2, 2, "Next in series: 5, 11, 23, 47, ?", "95", "91", "93", "96"],
+        [2, 2, "In a class of 40, A is 12th from left. What is A's position from right?", "29th", "28th", "30th", "27th"],
+        [2, 2, "Odd one out: Rupee, Dollar, Euro, Bank", "Bank", "Rupee", "Dollar", "Euro"],
+        [2, 2, "Mirror image of 4:40 on an analog clock?", "7:20", "8:20", "7:40", "6:20"],
+        [2, 2, "Seismograph is to Earthquake as Barometer is to?", "Atmospheric Pressure", "Temperature", "Humidity", "Wind Speed"],
+        [2, 2, "If WATER is coded as YCVGT, then FIRE is coded as?", "HKTG", "GJTF", "HKUF", "GKSG"],
+        [2, 2, "Next in series: 1, 3, 7, 13, 21, ?", "31", "29", "30", "33"],
+        [2, 2, "A is heavier than B, C is lighter than D, B is heavier than D. Heaviest is?", "A", "B", "D", "C"],
+        [2, 2, "How many times are clock hands at 90° in 12 hours?", "22", "24", "12", "11"],
+        [2, 2, "Odd one out: HTML, Python, Java, Keyboard", "Keyboard", "HTML", "Python", "Java"],
+        [2, 3, "Synonym of PRAGMATIC?", "Practical", "Idealistic", "Foolish", "Lazy"],
+        [2, 3, "Antonym of FRUGAL?", "Extravagant", "Thrifty", "Careful", "Economical"],
+        [2, 3, "Meaning of 'Burn the midnight oil'?", "Work or study late at night", "Waste fuel", "Start a fire", "Sleep early"],
+        [2, 3, "One-word substitution: 'A speech delivered without preparation'", "Extempore", "Monologue", "Soliloquy", "Debate"],
+        [2, 3, "Correct spelling of Maintenance?", "Maintenance", "Maintainance", "Maintanance", "Mentenance"],
+        [2, 3, "Fill in the blank: Neither the manager nor the employees ___ present.", "were", "was", "is", "has"],
+        [2, 3, "Synonym of ELOQUENT?", "Fluent", "Silent", "Awkward", "Shy"],
+        [2, 3, "Antonym of TRANSIENT?", "Permanent", "Brief", "Short", "Momentary"],
+        [2, 3, "Meaning of 'Hit the nail on the head'?", "Describe something exactly right", "Hurt yourself", "Build a house", "Make a mistake"],
+        [2, 3, "One-word substitution: 'A person who knows everything'", "Omniscient", "Omnipotent", "Omnipresent", "Optimist"],
+        [2, 3, "Fill in the blank: He congratulated me ___ my success.", "on", "for", "at", "with"],
+        [2, 3, "Synonym of RESILIENT?", "Tough and adaptable", "Fragile", "Weak", "Rigid"],
+        [2, 3, "Antonym of BENEVOLENT?", "Malevolent", "Kind", "Generous", "Helpful"],
+        [2, 3, "Plural of Criterion?", "Criteria", "Criterions", "Criterias", "Criterion"],
+        [2, 3, "Meaning of 'Add fuel to the fire'?", "Make a bad situation worse", "Cook faster", "Solve a problem", "Stay warm"],
+        [2, 3, "One-word substitution: 'Murder of a king'", "Regicide", "Homicide", "Suicide", "Patricide"],
+        [2, 3, "Fill in the blank: Scarcely had he arrived ___ it started raining.", "when", "than", "then", "while"],
+        [2, 3, "Synonym of AMBIGUOUS?", "Unclear", "Certain", "Obvious", "Direct"],
+        [2, 3, "Antonym of VERBOSE?", "Concise", "Wordy", "Long", "Talkative"],
+        [2, 3, "Identify the figure of speech: 'Time is a thief.'", "Metaphor", "Simile", "Alliteration", "Onomatopoeia"],
+        [2, 4, "SI unit of Frequency is?", "Hertz", "Decibel", "Newton", "Tesla"],
+        [2, 4, "Which gas is responsible for the greenhouse effect most significantly?", "Carbon Dioxide", "Oxygen", "Argon", "Neon"],
+        [2, 4, "What is the chemical name of Baking Soda?", "Sodium Bicarbonate", "Sodium Carbonate", "Sodium Chloride", "Calcium Carbonate"],
+        [2, 4, "Which metal is the best conductor of electricity?", "Silver", "Copper", "Gold", "Aluminum"],
+        [2, 4, "What is the formula for Kinetic Energy?", "1/2 mv^2", "mgh", "ma", "mv"],
+        [2, 4, "Which blood group is the universal recipient?", "AB+", "O-", "A+", "B+"],
+        [2, 4, "Which part of the human eye forms the image?", "Retina", "Cornea", "Iris", "Pupil"],
+        [2, 4, "What is the atomic number of Oxygen?", "8", "6", "16", "7"],
+        [2, 4, "Which vitamin is essential for blood clotting?", "Vitamin K", "Vitamin C", "Vitamin D", "Vitamin B1"],
+        [2, 4, "What is the chemical formula of Ozone?", "O3", "O2", "CO3", "H2O2"],
+        [2, 4, "Which phenomenon causes the sky to appear blue?", "Rayleigh Scattering", "Refraction", "Diffraction", "Reflection"],
+        [2, 4, "What is the unit of Luminous Intensity?", "Candela", "Lumen", "Lux", "Watt"],
+        [2, 4, "Which hormone regulates blood sugar levels?", "Insulin", "Adrenaline", "Thyroxine", "Estrogen"],
+        [2, 4, "Which non-metal is a good conductor of electricity?", "Graphite", "Sulfur", "Phosphorus", "Diamond"],
+        [2, 4, "What is the pH of vinegar approximately?", "2.5 to 3", "7", "9", "12"],
+        [2, 4, "Which device converts mechanical energy into electrical energy?", "Generator", "Motor", "Transformer", "Inverter"],
+        [2, 4, "Which chromosome pair determines a male child in humans?", "XY", "XX", "YY", "XO"],
+        [2, 4, "What is Dry Ice chemically?", "Solid Carbon Dioxide", "Frozen Water", "Solid Nitrogen", "Liquid Helium"],
+        [2, 4, "Which acid is present in curd?", "Lactic acid", "Citric acid", "Tartaric acid", "Oxalic acid"],
+        [2, 4, "What is the SI unit of Pressure?", "Pascal", "Newton", "Joule", "Bar"],
+        [2, 5, "Who was the Chairman of the Drafting Committee of the Indian Constitution?", "Dr. B. R. Ambedkar", "Dr. Rajendra Prasad", "Jawaharlal Nehru", "B. N. Rau"],
+        [2, 5, "Which Article of the Indian Constitution abolishes Untouchability?", "Article 17", "Article 15", "Article 18", "Article 21"],
+        [2, 5, "Telangana state was officially formed on?", "2 June 2014", "15 August 2014", "26 January 2014", "1 November 2014"],
+        [2, 5, "Which river is known as 'Dakshin Ganga'?", "Godavari", "Kaveri", "Krishna", "Mahanadi"],
+        [2, 5, "Headquarters of ISRO is located in?", "Bengaluru", "Hyderabad", "Sriharikota", "Mumbai"],
+        [2, 5, "Who won India's first individual Olympic Gold medal?", "Abhinav Bindra", "Neeraj Chopra", "Milkha Singh", "Sushil Kumar"],
+        [2, 5, "Which Mughal emperor built the Red Fort in Delhi?", "Shah Jahan", "Akbar", "Aurangzeb", "Jahangir"],
+        [2, 5, "Where is the headquarters of the World Health Organization (WHO)?", "Geneva", "New York", "Paris", "Rome"],
+        [2, 5, "Which Indian state has the longest coastline?", "Gujarat", "Andhra Pradesh", "Tamil Nadu", "Maharashtra"],
+        [2, 5, "Who wrote the book 'Wings of Fire'?", "A.P.J. Abdul Kalam", "Vikram Sarabhai", "C.V. Raman", "Ratan Tata"],
+        [2, 5, "Which is the largest public sector bank in India?", "State Bank of India", "Punjab National Bank", "Bank of Baroda", "Canara Bank"],
+        [2, 5, "Battle of Plassey was fought in which year?", "1757", "1764", "1857", "1526"],
+        [2, 5, "Which strait separates India and Sri Lanka?", "Palk Strait", "Malacca Strait", "Bering Strait", "Gibraltar Strait"],
+        [2, 5, "Who is the Supreme Commander of the Indian Armed Forces?", "President of India", "Prime Minister", "Defence Minister", "Chief of Defence Staff"],
+        [2, 5, "Kaziranga National Park is famous for?", "One-horned Rhinoceros", "Asiatic Lion", "Bengal Tiger", "Snow Leopard"],
+        [2, 5, "Which Indian city is called the 'Silicon Valley of India'?", "Bengaluru", "Hyderabad", "Pune", "Chennai"],
+        [2, 5, "When is National Voters' Day celebrated in India?", "25 January", "26 January", "15 August", "2 October"],
+        [2, 5, "Which classical dance form originated in Andhra Pradesh?", "Kuchipudi", "Bharatanatyam", "Kathakali", "Odissi"],
+        [2, 5, "Who founded the Brahmo Samaj?", "Raja Ram Mohan Roy", "Swami Vivekananda", "Dayananda Saraswati", "Ishwar Chandra Vidyasagar"],
+        [2, 5, "Which planet is known as Earth's Twin?", "Venus", "Mars", "Mercury", "Neptune"],
+        [3, 1, "A pipe fills a tank in 6 hrs, another empties it in 12 hrs. Together they fill it in?", "12 hours", "8 hours", "9 hours", "18 hours"],
+        [3, 1, "Successive discounts of 20% and 10% are equal to a single discount of?", "28%", "30%", "25%", "22%"],
+        [3, 1, "A sum at compound interest doubles in 4 years. In how many years will it become 8 times?", "12 years", "16 years", "8 years", "10 years"],
+        [3, 1, "Two trains 120m and 80m long run in opposite directions at 42 km/hr and 30 km/hr. Crossing time?", "10 seconds", "12 seconds", "8 seconds", "15 seconds"],
+        [3, 1, "If x + 1/x = 5, what is x^2 + 1/x^2?", "23", "25", "27", "21"],
+        [3, 1, "A shopkeeper sells at CP but uses 900g weight for 1kg. Profit %?", "11.11%", "10%", "9.09%", "12.5%"],
+        [3, 1, "Ratio of present ages of A and B is 4:5. After 6 years it is 5:6. A's present age?", "24 years", "30 years", "20 years", "18 years"],
+        [3, 1, "Difference between CI and SI on Rs 5000 at 10% for 2 years?", "Rs 50", "Rs 100", "Rs 25", "Rs 75"],
+        [3, 1, "If 12 men or 18 women finish a job in 14 days, 8 men and 16 women finish it in?", "9 days", "10 days", "12 days", "8 days"],
+        [3, 1, "A boat goes 24km upstream in 4 hrs and 36km downstream in 3 hrs. Speed of stream?", "3 km/hr", "6 km/hr", "9 km/hr", "2 km/hr"],
+        [3, 1, "What is the unit digit of 7^23?", "3", "7", "9", "1"],
+        [3, 1, "How many ways can 5 people sit around a circular table?", "24", "120", "60", "12"],
+        [3, 1, "If log10(2) = 0.301, what is log10(8)?", "0.903", "0.602", "0.803", "1.204"],
+        [3, 1, "A mixture of 40L has milk:water = 3:1. Water added to make it 2:1?", "5 liters", "10 liters", "8 liters", "4 liters"],
+        [3, 1, "Mean of 10 numbers is 15. One number 25 is replaced by 35. New mean?", "16", "15.5", "17", "14"],
+        [3, 1, "If A's salary is 25% more than B's, B's salary is how much % less than A's?", "20%", "25%", "16.67%", "15%"],
+        [3, 1, "Radius of a circle increases by 10%. Area increases by?", "21%", "20%", "10%", "22%"],
+        [3, 1, "Remainder when 2^31 is divided by 5?", "3", "2", "1", "4"],
+        [3, 1, "Value of cos(120°)?", "-0.5", "0.5", "-0.866", "0"],
+        [3, 1, "Number of diagonals in an octagon?", "20", "16", "24", "28"],
+        [3, 2, "Statements: All clouds are rain. Some rain is water. Conclusion: Some clouds are water.", "Does not follow", "Definitely follows", "Always true", "None"],
+        [3, 2, "In a code, '123' = 'bright little boy', '145' = 'tall big boy', '637' = 'beautiful little flower'. Code for 'bright'?", "2", "1", "3", "4"],
+        [3, 2, "A cube painted red on all faces is cut into 64 smaller equal cubes. How many have exactly 2 faces painted?", "24", "8", "12", "16"],
+        [3, 2, "Next in series: 3, 12, 27, 48, 75, ?", "108", "96", "100", "112"],
+        [3, 2, "5 friends sit in a row. P is next to Q, R is at extreme left, S is between Q and T. Who is in the middle?", "Q", "P", "S", "T"],
+        [3, 2, "What was the day of the week on 15 August 1947?", "Friday", "Thursday", "Saturday", "Wednesday"],
+        [3, 2, "Find the missing term: 4, 9, 25, 49, 121, ?", "169", "144", "196", "136"],
+        [3, 2, "A clock gains 2 mins every hour. Set right at 8 AM, true time when it shows 1:10 PM same day?", "1:00 PM", "12:55 PM", "1:05 PM", "12:50 PM"],
+        [3, 2, "Statement: 'Heavy rain flooded the city.' Action: 'Drainage system should be upgraded.'", "Strong course of action", "Weak course of action", "Irrelevant", "Contradictory"],
+        [3, 2, "If P$Q means P is father of Q, P#Q means P is mother of Q, P*Q means P is sister of Q. How is N related to K in K*L$M#N?", "Grandchild", "Nephew", "Son", "Cousin"],
+        [3, 2, "Odd one out: 27, 64, 125, 144", "144", "27", "64", "125"],
+        [3, 2, "Next in series: 1, 2, 6, 15, 31, ?", "56", "55", "52", "60"],
+        [3, 2, "In a 4x4 chessboard grid, total number of squares of all sizes?", "30", "16", "24", "20"],
+        [3, 2, "If 'MIND' is coded as 'KGLB', how is 'ARGUE' coded?", "YPESC", "YPESD", "XQESC", "YPFSC"],
+        [3, 2, "Statements: No door is dog. All dogs are cats. Conclusion: Some cats are not doors.", "Follows", "Does not follow", "False", "Uncertain"],
+        [3, 2, "A is 16th from left and B is 18th from right. After swapping, A is 25th from left. Total persons?", "42", "43", "41", "40"],
+        [3, 2, "Next in series: 7, 26, 63, 124, 215, ?", "342", "343", "336", "340"],
+        [3, 2, "Find the odd pair: (4, 16), (6, 36), (8, 64), (9, 72)", "(9, 72)", "(4, 16)", "(6, 36)", "(8, 64)"],
+        [3, 2, "A man faces North-West, turns 90° clockwise, then 180° anti-clockwise, then 90° same direction. Now facing?", "South-East", "North-East", "South-West", "North-West"],
+        [3, 2, "How many leap years are there in 400 consecutive years?", "97", "100", "96", "98"],
+        [3, 3, "Synonym of LOQUACIOUS?", "Talkative", "Silent", "Shy", "Brief"],
+        [3, 3, "Antonym of ALTRUISTIC?", "Selfish", "Generous", "Kind", "Charitable"],
+        [3, 3, "Meaning of 'A Hobson's choice'?", "No real choice at all", "Best of two choices", "Difficult decision", "Lucky guess"],
+        [3, 3, "One-word substitution: 'A government run by the wealthy'", "Plutocracy", "Oligarchy", "Aristocracy", "Theocracy"],
+        [3, 3, "Synonym of FASTIDIOUS?", "Hard to please / Meticulous", "Careless", "Quick", "Easygoing"],
+        [3, 3, "Antonym of TACITURN?", "Garrulous", "Quiet", "Reserved", "Silent"],
+        [3, 3, "Meaning of 'Bona fide'?", "Genuine / In good faith", "Fake", "Temporary", "By force"],
+        [3, 3, "One-word substitution: 'A remedy for all diseases'", "Panacea", "Antibiotic", "Antidote", "Placebo"],
+        [3, 3, "Correctly spelled word:", "Bureaucracy", "Bureacracy", "Burocracy", "Bureaucrasy"],
+        [3, 3, "Synonym of ENERVATE?", "Weaken", "Energize", "Strengthen", "Inspire"],
+        [3, 3, "Antonym of ESOTERIC?", "Common / Well-known", "Secret", "Obscure", "Complex"],
+        [3, 3, "Meaning of 'To rest on one's laurels'?", "Be satisfied with past achievements", "Work even harder", "Retire early", "Win a prize"],
+        [3, 3, "One-word substitution: 'Fear of open or public spaces'", "Agoraphobia", "Claustrophobia", "Acrophobia", "Xenophobia"],
+        [3, 3, "Fill in the blank: The jury ___ divided in their opinions.", "were", "was", "is", "has"],
+        [3, 3, "Synonym of RECALCITRANT?", "Defiant / Stubborn", "Obedient", "Helpful", "Calm"],
+        [3, 3, "Antonym of PROLIFIC?", "Barren / Unproductive", "Fertile", "Creative", "Abundant"],
+        [3, 3, "Meaning of 'Sine die'?", "Indefinitely without a set date", "Until tomorrow", "Immediately", "With a deadline"],
+        [3, 3, "One-word substitution: 'A person indifferent to pleasure or pain'", "Stoic", "Cynic", "Epicure", "Ascetic"],
+        [3, 3, "Synonym of SANGUINE?", "Optimistic", "Pessimistic", "Angry", "Gloomy"],
+        [3, 3, "Antonym of OBFUSCATE?", "Clarify", "Confuse", "Darken", "Hide"],
+        [3, 4, "Which Indian physicist won the Nobel Prize for scattering of light?", "C. V. Raman", "S. N. Bose", "Homi Bhabha", "Vikram Sarabhai"],
+        [3, 4, "What does CRISPR-Cas9 technology enable?", "Precise gene editing", "Nuclear fusion", "Quantum computing", "Satellite propulsion"],
+        [3, 4, "Which layer of the atmosphere contains the Ozone layer?", "Stratosphere", "Troposphere", "Mesosphere", "Thermosphere"],
+        [3, 4, "Which blood protein carries oxygen?", "Hemoglobin", "Albumin", "Fibrinogen", "Globulin"],
+        [3, 4, "What is the SI unit of Radioactivity?", "Becquerel", "Sievert", "Gray", "Curie"],
+        [3, 4, "Optical fibers work on the principle of?", "Total Internal Reflection", "Refraction", "Diffraction", "Polarization"],
+        [3, 4, "Which noble gas is used in radiotherapy for cancer treatment?", "Radon", "Helium", "Argon", "Neon"],
+        [3, 4, "What is the powerhouse molecule of cellular energy?", "ATP", "DNA", "RNA", "ADP"],
+        [3, 4, "Which Indian space mission successfully landed near the Moon's south pole?", "Chandrayaan-3", "Chandrayaan-1", "Mangalyaan", "Aditya-L1"],
+        [3, 4, "Aditya-L1 is India's first space mission to study?", "The Sun", "Mars", "Venus", "Jupiter"],
+        [3, 4, "Which acid is used in lead-acid car batteries?", "Sulfuric acid", "Nitric acid", "Hydrochloric acid", "Phosphoric acid"],
+        [3, 4, "What is the full form of LASER?", "Light Amplification by Stimulated Emission of Radiation", "Light Absorption by Standard Energy Rays", "Linear Amplification of Solar Energy", "Light Activity by Spectral Emission"],
+        [3, 4, "Which disease is caused by the deficiency of Iodine?", "Goitre", "Rickets", "Anemia", "Beriberi"],
+        [3, 4, "Which metal is extracted from Bauxite ore?", "Aluminum", "Iron", "Copper", "Zinc"],
+        [3, 4, "What is the Doppler Effect associated with?", "Change in observed wave frequency due to motion", "Bending of light in water", "Magnetic induction", "Heat transfer"],
+        [3, 4, "Which enzyme in human saliva breaks down starch?", "Amylase", "Pepsin", "Lipase", "Trypsin"],
+        [3, 4, "Which protocol governs secure encrypted web browsing (HTTPS)?", "TLS / SSL", "FTP", "SMTP", "UDP"],
+        [3, 4, "Which alloy is used to make permanent magnets (Alnico)?", "Aluminum, Nickel, Cobalt", "Iron, Carbon, Zinc", "Copper, Tin, Lead", "Silver, Gold, Nickel"],
+        [3, 4, "What is the escape velocity from the Moon approximately?", "2.38 km/s", "11.2 km/s", "5.5 km/s", "9.8 km/s"],
+        [3, 4, "Which bacteria converts milk into curd?", "Lactobacillus", "E. coli", "Rhizobium", "Streptococcus"],
+        [3, 5, "Which Constitutional Amendment is known as the 'Mini-Constitution'?", "42nd Amendment (1976)", "44th Amendment (1978)", "73rd Amendment (1992)", "86th Amendment (2002)"],
+        [3, 5, "Under which Article can the President promulgate an Ordinance?", "Article 123", "Article 213", "Article 352", "Article 356"],
+        [3, 5, "Which Article deals with the Finance Commission of India?", "Article 280", "Article 324", "Article 148", "Article 110"],
+        [3, 5, "Money Bill is defined under which Article of the Indian Constitution?", "Article 110", "Article 112", "Article 108", "Article 117"],
+        [3, 5, "Who is the guardian of the Public Purse in India?", "Comptroller and Auditor General (CAG)", "Finance Minister", "RBI Governor", "Attorney General"],
+        [3, 5, "Which committee recommended Fundamental Duties in the Indian Constitution?", "Swaran Singh Committee", "Sarkaria Commission", "Balwant Rai Mehta Committee", "Mandal Commission"],
+        [3, 5, "What is the minimum age to become a member of the Rajya Sabha?", "30 years", "25 years", "35 years", "21 years"],
+        [3, 5, "Which Constitutional Amendment lowered the voting age from 21 to 18?", "61st Amendment (1988)", "42nd Amendment", "52nd Amendment", "73rd Amendment"],
+        [3, 5, "Anti-Defection Law is contained in which Schedule of the Constitution?", "10th Schedule", "8th Schedule", "9th Schedule", "11th Schedule"],
+        [3, 5, "Which body conducts elections to Panchayats and Municipalities?", "State Election Commission", "Election Commission of India", "Governor", "District Collector"],
+        [3, 5, "What does 'Stagflation' mean in economics?", "High inflation with stagnant growth and unemployment", "Rapid GDP growth with deflation", "Zero inflation and full employment", "Falling prices with rising exports"],
+        [3, 5, "Who chairs the GST Council of India?", "Union Finance Minister", "Prime Minister", "RBI Governor", "Finance Secretary"],
+        [3, 5, "Which Five-Year Plan gave the slogan 'Garibi Hatao'?", "Fifth Five-Year Plan", "Third Five-Year Plan", "Fourth Five-Year Plan", "Sixth Five-Year Plan"],
+        [3, 5, "Which Indian organization publishes the 'Financial Stability Report'?", "Reserve Bank of India (RBI)", "NITI Aayog", "SEBI", "Ministry of Finance"],
+        [3, 5, "Who was the founder of the Vijayanagara Empire?", "Harihara I and Bukka Raya I", "Krishnadevaraya", "Rajaraja Chola", "Pulakeshin II"],
+        [3, 5, "Where did Gautama Buddha deliver his first sermon?", "Sarnath", "Bodh Gaya", "Lumbini", "Kushinagar"],
+        [3, 5, "Which Governor-General abolished the practice of Sati in 1829?", "Lord William Bentinck", "Lord Dalhousie", "Lord Cornwallis", "Warren Hastings"],
+        [3, 5, "The Tropic of Cancer passes through how many Indian states?", "8 states", "6 states", "7 states", "9 states"],
+        [3, 5, "Which mountain pass connects Leh to Srinagar?", "Zoji La", "Nathu La", "Rohtang Pass", "Shipki La"],
+        [3, 5, "Where is the headquarters of the Asian Development Bank (ADB)?", "Manila", "Tokyo", "Shanghai", "Singapore"]
     ];
 
-    // --- Dynamic Data Expander Engine ---
-    // Unrolls exactly 500 highly detailed questions into the format the engine needs!
-    const levels = {1: "10th Level", 2: "Intermediate Level", 3: "Graduation Level"};
+    const levels = { 1: '10th Level', 2: 'Intermediate Level', 3: 'Graduation Level' };
     const traits = {
-        1: {m: "Numerical Ability", t: "numerical"},
-        2: {m: "Logical Reasoning", t: "logical"},
-        3: {m: "Verbal Ability", t: "verbal"},
-        4: {m: "General Science", t: "general_awareness"},
-        5: {m: "General Studies", t: "general_awareness"}
+        1: { m: 'Numerical Ability', t: 'numerical' },
+        2: { m: 'Logical Reasoning', t: 'logical' },
+        3: { m: 'Verbal Ability', t: 'verbal' },
+        4: { m: 'General Science', t: 'general_awareness' },
+        5: { m: 'General Studies', t: 'general_awareness' }
     };
 
     return raw.map(q => {
         let opts = [
-            { text: String(q[3]), val: 5 }, // Correct answer
-            { text: String(q[4]), val: 0 }, // Wrong answer 1
-            { text: String(q[5]), val: 0 }, // Wrong answer 2
-            { text: String(q[6]), val: 0 }  // Wrong answer 3
+            { text: String(q[3]), val: 5 },
+            { text: String(q[4]), val: 0 },
+            { text: String(q[5]), val: 0 },
+            { text: String(q[6]), val: 0 }
         ];
-        
-        // Advanced Feature: Automatically shuffle options
         for (let i = opts.length - 1; i > 0; i--) {
             const j = Math.floor(Math.random() * (i + 1));
             [opts[i], opts[j]] = [opts[j], opts[i]];
         }
-        
         return {
-            module: traits[q[1]].m, 
-            text: String(q[2]), 
+            module: traits[q[1]].m,
+            text: String(q[2]),
             trait: traits[q[1]].t,
-            traitType: "aptitude", 
-            type: "mcq", 
-            qualifications: [levels[q[0]]], 
+            traitType: 'aptitude',
+            type: 'mcq',
+            qualifications: [levels[q[0]]],
             options: opts
         };
     });
 })();
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = window.academicPart2;
+}
