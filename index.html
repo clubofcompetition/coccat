@@ -958,7 +958,7 @@
     // ==========================================
     const CONFIG = Object.freeze({
         PAYMENT_LINK: "https://payments.cashfree.com/forms/catfee",
-        GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbydcKsOEn2H99u7zy12xTG0n-xahgHZyGKHJrDrqozoznud8W6fdomXCE6h8COIANW3/exec",
+        GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxhcim43ccErX0Da2HldTUHrcvDewe8Zkhqx9awdR3I_S8XA_YLbpnUz6OFlA2p1BgP/exec",
         TIMER_SECONDS: 60,
         MAX_CHEAT_WARNINGS: 3,
         MIN_HUMAN_READ_MS: 1800,
@@ -2154,7 +2154,7 @@
 
             window.location.href = CONFIG.PAYMENT_LINK;
         } catch (error) {
-            showToast("Network Error. Please check your connection and try again.");
+            showToast((error && error.message && error.message !== "Failed to fetch") ? error.message : "Network Error. Please check your connection and try again.");
             if (btn) {
                 btn.innerHTML = `<i class="fas fa-check-circle text-lg sm:text-xl"></i><span>Pay to Start</span>`;
                 btn.disabled = false;
@@ -2200,14 +2200,24 @@
                 let riasecPool = [];
                 let academicPoolRaw = [];
 
+                const loadedRiasecRefs = new Set();
                 for (let i = 1; i <= 10; i++) {
-                    let partData = getSafeGlobalVar(`questionsPart${i}`) || getSafeGlobalVar(`questions_part${i}`);
-                    if (Array.isArray(partData)) riasecPool.push(...partData);
+                    [`questionsPart${i}`, `questions_part${i}`].forEach(name => {
+                        let partData = getSafeGlobalVar(name);
+                        if (Array.isArray(partData) && !loadedRiasecRefs.has(partData)) {
+                            loadedRiasecRefs.add(partData);
+                            riasecPool.push(...partData);
+                        }
+                    });
                 }
-                for (let i = 1; i <= 2; i++) {
-                    let acadData = getSafeGlobalVar(`academicPart${i}`) || getSafeGlobalVar(`academic_part${i}`);
-                    if (Array.isArray(acadData)) academicPoolRaw.push(...acadData);
-                }
+                const loadedAcadRefs = new Set();
+                ['academicPart1', 'academic_part1', 'academicPart2', 'academic_part2'].forEach(name => {
+                    let acadData = getSafeGlobalVar(name);
+                    if (Array.isArray(acadData) && !loadedAcadRefs.has(acadData)) {
+                        loadedAcadRefs.add(acadData);
+                        academicPoolRaw.push(...acadData);
+                    }
+                });
 
                 if (riasecPool.length === 0) {
                     const traits = ['realistic', 'investigative', 'artistic', 'social', 'enterprising', 'conventional'];
@@ -2236,9 +2246,19 @@
                     }
                 }
 
+                const eduVal = String(studentData.educationCourse || '').toLowerCase();
+                let targetEduKey = 'graduation';
+                if (eduVal.includes('10th') || eduVal.includes('iti')) {
+                    targetEduKey = '10th';
+                } else if (eduVal.includes('12th') || eduVal.includes('inter') || eduVal.includes('diploma') || eduVal.includes('polytechnic')) {
+                    targetEduKey = 'intermediate';
+                }
                 let academicPool = academicPoolRaw.filter(q => {
                     if (!q.qualifications || q.qualifications.length === 0 || q.qualifications.includes("All")) return true;
-                    return q.qualifications.some(qual => qual.toLowerCase().includes("10th") || qual.toLowerCase().includes("all"));
+                    return q.qualifications.some(qual => {
+                        const ql = String(qual).toLowerCase();
+                        return ql.includes(targetEduKey) || ql.includes("all");
+                    });
                 });
                 let fallbackAcademicPool = academicPoolRaw.filter(q => !academicPool.includes(q));
 
