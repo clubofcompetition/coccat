@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+    <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
 
     <!-- Tailwind Config -->
     <script>
@@ -1690,17 +1691,17 @@
     function handleUrlStart() {
         const urlParams = new URLSearchParams(window.location.search);
         if (urlParams.get('payment') === 'success') {
-            const linkId = urlParams.get('link_id') || '';
+            const orderId = urlParams.get('order_id') || urlParams.get('link_id') || '';
             try { window.history.replaceState({}, document.title, window.location.pathname); } catch (e) {}
 
             if (CONFIG.BACKEND_VERIFY_MODE) {
-                if (!linkId) {
-                    showToast("Invalid payment link. Please complete payment first.", "error");
+                if (!orderId) {
+                    showToast("Invalid payment order. Please complete payment first.", "error");
                     goToStage(1);
                     return;
                 }
                 showToast("Verifying payment...", "info");
-                fetch(`${CONFIG.GOOGLE_SCRIPT_URL}?action=verifyLink&link_id=${encodeURIComponent(linkId)}`)
+                fetch(`${CONFIG.GOOGLE_SCRIPT_URL}?action=verifyOrder&order_id=${encodeURIComponent(orderId)}`)
                     .then(r => r.json())
                     .then(res => {
                         if (!res.verified) {
@@ -2142,14 +2143,24 @@
 
             if (CONFIG.BACKEND_VERIFY_MODE) {
                 const studentId = safeStorage.get('coc_student_id') || ('COC-' + Date.now());
-                const createUrl = `${CONFIG.GOOGLE_SCRIPT_URL}?action=createLink&name=${encodeURIComponent(name)}&phone=${encodeURIComponent(phoneRaw)}&email=${encodeURIComponent(email)}&studentId=${encodeURIComponent(studentId)}`;
-                const linkResp = await fetch(createUrl);
-                const linkJson = await linkResp.json();
-                if (linkJson && linkJson.ok && linkJson.link_url) {
-                    window.location.href = linkJson.link_url;
+                const createUrl = `${CONFIG.GOOGLE_SCRIPT_URL}?action=createOrder&name=${encodeURIComponent(name)}&phone=${encodeURIComponent(phoneRaw)}&email=${encodeURIComponent(email)}&studentId=${encodeURIComponent(studentId)}`;
+                const orderResp = await fetch(createUrl);
+                const orderJson = await orderResp.json();
+                if (orderJson && orderJson.ok && orderJson.payment_session_id) {
+                    if (typeof window.Cashfree !== 'function') {
+                        throw new Error("Cashfree checkout SDK failed to load. Please refresh and try again.");
+                    }
+                    const cashfree = window.Cashfree({ mode: orderJson.mode || "production" });
+                    const checkoutRes = await cashfree.checkout({
+                        paymentSessionId: orderJson.payment_session_id,
+                        redirectTarget: "_self"
+                    });
+                    if (checkoutRes && checkoutRes.error) {
+                        throw new Error(checkoutRes.error.message || "Payment checkout error.");
+                    }
                     return;
                 }
-                throw new Error((linkJson && linkJson.message) || "Failed to generate payment link");
+                throw new Error((orderJson && orderJson.message) || "Failed to create payment order");
             }
 
             window.location.href = CONFIG.PAYMENT_LINK;
